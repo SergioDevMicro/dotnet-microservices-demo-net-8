@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/services/">
+    <Project Path="services/OrderService/OrderService.csproj" />
+    <Project Path="services/ProductService/ProductService.csproj" />
+  </Folder>
+  <Project Path="ProductService.Tests/ProductService.Tests.csproj" />
+</Solution>
